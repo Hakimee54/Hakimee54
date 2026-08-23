@@ -1,16 +1,15 @@
-## Hi there 👋
+Hi, I’m Shuaibu 👋
+Python backend developer focused on FastAPI, REST APIs, integrations, automation, and practical backend systems.
 
-<!--
-**Hakimee54/Hakimee54** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build web applications with features such as authentication, automated workflows, PDF generation, analytics, payment tracking, and API-driven business logic.
 
-Here are some ideas to get you started:
+Current focus: Python backend development, FastAPI, APIs, automation, and production-ready web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Featured project: Smart Invoice Tracker — a deployed invoice management SaaS with automated reminders, payment tracking, PDF records, analytics, and reporting.
+
+Python • FastAPI • REST APIs • Git • GitHub • HTML • CSS • JavaScript
+
+
+LinkedIn: www.linkedin.com/in/shuaibu-abubakar-Hakimee54
+Smart Invoice site: https://smartinvoice.site
+Upwork 
